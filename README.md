@@ -45,7 +45,9 @@ My own assistant: an Android app plus a Python daemon, with voice calls, a docum
 ## 🏆 Proof, not adjectives
 
 - **2 products live in production** — KFit and GymWorld, shipped and updated continuously
-- **19 public releases** in [Karthik77-kk/kfit](https://github.com/Karthik77-kk/kfit/releases) — latest KFit **v4.0.2** (20 Dec 2026), latest JARVIS **v1.0.676** (23 Dec 2026)
+- **Shipped in public** — KFit releases are public and downloadable in [Karthik77-kk/kfit](https://github.com/Karthik77-kk/kfit/releases); these badges update themselves:
+
+[![KFit release](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FKarthik77-kk%2Fkfit%2Freleases%2Flatest&query=%24.name&label=KFit%20release&style=flat-square&color=16a34a)](https://github.com/Karthik77-kk/kfit/releases/latest) [![Released](https://img.shields.io/github/release-date/Karthik77-kk/kfit?style=flat-square&color=16a34a&label=released)](https://github.com/Karthik77-kk/kfit/releases) [![Release downloads](https://img.shields.io/github/downloads/Karthik77-kk/kfit/total?style=flat-square&color=16a34a&label=release%20downloads)](https://github.com/Karthik77-kk/kfit/releases)
 - **Android + Web, one account** — KFit syncs the same data both ways between app and PWA
 - **Full-stack solo** — Flutter apps, TypeScript PWAs, Astro sites, Python services, Cloudflare Workers
 - **GitHub achievements** — Pull Shark ×3 · Pair Extraordinaire ×3 · Quickdraw · YOLO · GitHub Pro
