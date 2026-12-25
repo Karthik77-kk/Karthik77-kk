@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-label="Karthik M - I build products people actually use. KFit, GymWorld and JARVIS.">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16a34a"/><stop offset="0.55" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="798" height="338" rx="24" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="1" y="1" width="798" height="8" rx="4" fill="url(#accent)"/>
+  <g fill="#8b949e" opacity="0.35">
+    <circle cx="640" cy="52" r="3"/><circle cx="668" cy="52" r="3"/><circle cx="696" cy="52" r="3"/><circle cx="724" cy="52" r="3"/><circle cx="752" cy="52" r="3"/><circle cx="640" cy="80" r="3"/><circle cx="668" cy="80" r="3"/><circle cx="696" cy="80" r="3"/><circle cx="724" cy="80" r="3"/><circle cx="752" cy="80" r="3"/><circle cx="640" cy="108" r="3"/><circle cx="668" cy="108" r="3"/><circle cx="696" cy="108" r="3"/><circle cx="724" cy="108" r="3"/><circle cx="752" cy="108" r="3"/>
+  </g>
+  <text x="56" y="72" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="2.5" fill="#8b949e">BENGALURU, INDIA · INDIE BUILDER</text>
+  <text x="54" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#e6edf3">Karthik M</text>
+  <text x="56" y="192" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#e6edf3">I build products people actually use.</text>
+  <text x="56" y="232" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#8b949e">Fitness · gym software · personal AI</text>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3">
+    <rect x="56" y="262" width="118" height="44" rx="22" fill="#161b22" stroke="#30363d"/>
+    <circle cx="82" cy="284" r="7" fill="#16a34a"/><text x="98" y="292">KFit</text>
+    <rect x="190" y="262" width="172" height="44" rx="22" fill="#161b22" stroke="#30363d"/>
+    <circle cx="216" cy="284" r="7" fill="#2563eb"/><text x="232" y="292">GymWorld</text>
+    <rect x="378" y="262" width="146" height="44" rx="22" fill="#161b22" stroke="#30363d"/>
+    <circle cx="404" cy="284" r="7" fill="#7c3aed"/><text x="420" y="292">JARVIS</text>
+  </g>
+</svg>
